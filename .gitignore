@@ -1,0 +1,56 @@
+# Ignorar archivos sensibles
+.env
+*.pyc
+__pycache__/
+*.pkl
+*.pickle
+token.pickle
+.streamlit/secrets.toml
+
+# Ignorar archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Ignorar entornos virtuales
+venv/
+env/
+ENV/
+
+# Ignorar carpetas de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignorar archivos de sistema
+*.bak
+*~
+
+# Ignorar documentación de instrucciones (no necesaria en GitHub)
+INSTRUCCIONES_CREDENCIALES.md
+PASO_*.md
+PASOS_FALTANTES.md
+EMPIEZA_AQUI.txt
+ESTADO_ACTUAL.txt
+RESUMEN_COMPLETO.md
+INICIO_RAPIDO.md
+SUBIR_A_GITHUB.md
+DEPLOY_STREAMLIT.md
+GUIA_DEPLOY_PASO_A_PASO.md
+
+# Ignorar archivos de actividad (PDF y Word)
+*.pdf
+*.docx
+*.jpeg
+*.jpg
+*.png
+
+# Ignorar scripts de test
+test_*.py
+obtener_chat_id.py
+
+# Ignorar archivos de instalación
+instalar.bat
+iniciar.bat
